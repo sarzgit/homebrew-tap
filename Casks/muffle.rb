@@ -1,6 +1,6 @@
 cask "muffle" do
-  version "0.2.1"
-  sha256 "18d9c1a07dafe828448c11c53a85b0a06e4974f3893d30f63d0955a5cb9f7d87"
+  version "0.3.0"
+  sha256 "a230dd39eba2620232d993649babc533bedb7be28b16fd1b198037a7507aa6bf"
 
   url "https://github.com/sarzgit/muffle/releases/download/v#{version}/Muffle-#{version}.zip"
   name "Muffle"
@@ -18,8 +18,6 @@ cask "muffle" do
   ]
 
   caveats <<~EOS
-    Muffle isn't notarized yet. If macOS blocks the first launch, open
-    System Settings > Privacy & Security and click "Open Anyway".
     At the moment, support is verified for the WH-1000XM6.
   EOS
 end
