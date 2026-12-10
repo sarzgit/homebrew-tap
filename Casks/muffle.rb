@@ -1,10 +1,10 @@
 cask "muffle" do
-  version "0.3.0"
-  sha256 "a230dd39eba2620232d993649babc533bedb7be28b16fd1b198037a7507aa6bf"
+  version "0.4.0"
+  sha256 "ef7f685ad4af0bc83356a030f00ad7daa8157259238ac2756f38b698d49a6be0"
 
   url "https://github.com/sarzgit/muffle/releases/download/v#{version}/Muffle-#{version}.zip"
   name "Muffle"
-  desc "Menu bar controls for noise cancelling headphones"
+  desc "Menu bar controls for Sony noise cancelling headphones"
   homepage "https://github.com/sarzgit/muffle"
 
   depends_on macos: ">= :sonoma"
