@@ -8,7 +8,7 @@ cask "muffle" do
   homepage "https://github.com/sarzgit/muffle"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Muffle.app"
   binary "#{appdir}/Muffle.app/Contents/MacOS/muffle"
