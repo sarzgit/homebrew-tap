@@ -1,6 +1,6 @@
 cask "muffle" do
-  version "0.5.0"
-  sha256 "4be3e6ce883ebd19f473b537c865b80f1caa5f7b42f5cd3375c4aae256660cd8"
+  version "0.5.1"
+  sha256 "f3d5197771c19baff5580d001b21e940b3d67ab79ed2e39a6d3e16a4d9c29b48"
 
   url "https://github.com/sarzgit/muffle/releases/download/v#{version}/Muffle-#{version}.dmg"
   name "Muffle"
