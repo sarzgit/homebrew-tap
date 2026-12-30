@@ -1,6 +1,6 @@
 cask "muffle" do
-  version "0.2.1"
-  sha256 "afa7ad404fb3f3cbfae16a9deae5cac1fd78e4fdf8de22077cdf8091499af168"
+  version "0.3.0"
+  sha256 "30536fda0461877f584e1ac4732ce1ae468fbccb1080be3a19c1aef3c5df8e0e"
 
   url "https://github.com/sarzgit/muffle/releases/download/v#{version}/Muffle-#{version}.dmg"
   name "Muffle"
@@ -21,11 +21,12 @@ cask "muffle" do
   uninstall quit: "dev.sarzgit.muffle"
 
   zap trash: [
+    "~/Library/Application Support/dev.sarzgit.muffle.instance",
     "~/Library/Application Support/Muffle",
     "~/Library/Preferences/dev.sarzgit.muffle.plist",
   ]
 
   caveats <<~EOS
-    At the moment, support is verified for the WH-1000XM6.
+    Support is verified for WH-1000XM6 and ULT WEAR (WH-ULT900N).
   EOS
 end
